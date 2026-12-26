@@ -1,0 +1,31 @@
+{
+  "seed": 7,
+  "experts": 3,
+  "train_until": 48,
+  "test_from": 60,
+  "model": {
+    "width": 32,
+    "length": 16,
+    "heads": 1,
+    "layers": 2,
+    "dropout": 0.15
+  },
+  "train": {
+    "epochs": 5,
+    "batch_size": 128,
+    "lr": 0.003,
+    "negatives": 12
+  },
+  "care": {
+    "initial": 0.5,
+    "alpha": 0.1,
+    "rho": 0.05,
+    "eta": 0.01,
+    "beta": 0.7,
+    "gamma": 1.1,
+    "eps": 0.000001,
+    "utility": "recall",
+    "detector": "both"
+  },
+  "display": 15
+}

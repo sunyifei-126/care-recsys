@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "CARE RecSys"
+message: "Please cite the paper when using CARE in research."
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - name: CARE RecSys contributors
+preferred-citation:
+  type: conference-paper
+  title: "CARE: Adaptive Calibration for Reliable Recommendations"
+  authors:
+    - family-names: Bisht
+      given-names: Nitin
+    - family-names: Huo
+      given-names: Huan
+    - family-names: Gong
+      given-names: Xiuwen
+    - family-names: Xu
+      given-names: Guandong
+  year: 2026
+  collection-title: "Proceedings of the 43rd International Conference on Machine Learning"
+  volume: 306
+  start: 8340
+  end: 8372
+  url: "https://proceedings.mlr.press/v306/bisht26b.html"
